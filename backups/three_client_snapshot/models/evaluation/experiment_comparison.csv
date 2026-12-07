@@ -1,0 +1,15 @@
+dataset,method,department,accuracy,macro_precision,macro_recall,macro_f1
+graduate_dropout,Local Baseline,department_01,0.8361,0.8867,0.7924,0.8096
+graduate_dropout,Local Baseline,department_02,0.8361,0.8741,0.7962,0.8122
+graduate_dropout,Local Baseline,department_03,0.3981,0.6254,0.505,0.2955
+graduate_dropout,Local Baseline Average,All departments,0.6901,0.7954,0.6979,0.6391
+graduate_dropout,Centralized,Global Model,0.8967,0.9005,0.8818,0.8892
+graduate_dropout,FEDAVG,Global Model,0.8306,0.8468,0.7986,0.8111
+graduate_dropout,FEDPROX,Global Model,0.8306,0.8468,0.7986,0.8111
+pass_fail,Local Baseline,department_01,0.7468,0.7129,0.6938,0.7008
+pass_fail,Local Baseline,department_02,0.481,0.694,0.6132,0.4642
+pass_fail,Local Baseline,department_03,0.6962,0.6463,0.607,0.6108
+pass_fail,Local Baseline Average,All departments,0.6413,0.6844,0.638,0.5919
+pass_fail,Centralized,Global Model,0.7468,0.7153,0.7231,0.7187
+pass_fail,FEDAVG,Global Model,0.8228,0.8074,0.7798,0.7905
+pass_fail,FEDPROX,Global Model,0.8228,0.8074,0.7798,0.7905

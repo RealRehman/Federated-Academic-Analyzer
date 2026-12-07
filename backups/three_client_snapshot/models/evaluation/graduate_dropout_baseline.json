@@ -1,0 +1,74 @@
+[
+    {
+        "department": "department_01",
+        "training_records": 1500,
+        "test_records": 726,
+        "accuracy": 0.8361,
+        "macro_precision": 0.8867,
+        "macro_recall": 0.7924,
+        "macro_f1": 0.8096,
+        "confusion_matrix": [
+            [
+                168,
+                116
+            ],
+            [
+                3,
+                439
+            ]
+        ],
+        "classes": [
+            "Dropout",
+            "Graduate"
+        ],
+        "model_path": "/run/media/mudassir_rehman/Data1/RIIO/Federated_Analyzer/Federated-Academic-Analyzer/models/local_baselines/graduate_dropout/department_01.joblib"
+    },
+    {
+        "department": "department_02",
+        "training_records": 419,
+        "test_records": 726,
+        "accuracy": 0.8361,
+        "macro_precision": 0.8741,
+        "macro_recall": 0.7962,
+        "macro_f1": 0.8122,
+        "confusion_matrix": [
+            [
+                174,
+                110
+            ],
+            [
+                9,
+                433
+            ]
+        ],
+        "classes": [
+            "Dropout",
+            "Graduate"
+        ],
+        "model_path": "/run/media/mudassir_rehman/Data1/RIIO/Federated_Analyzer/Federated-Academic-Analyzer/models/local_baselines/graduate_dropout/department_02.joblib"
+    },
+    {
+        "department": "department_03",
+        "training_records": 985,
+        "test_records": 726,
+        "accuracy": 0.3981,
+        "macro_precision": 0.6254,
+        "macro_recall": 0.505,
+        "macro_f1": 0.2955,
+        "confusion_matrix": [
+            [
+                283,
+                1
+            ],
+            [
+                436,
+                6
+            ]
+        ],
+        "classes": [
+            "Dropout",
+            "Graduate"
+        ],
+        "model_path": "/run/media/mudassir_rehman/Data1/RIIO/Federated_Analyzer/Federated-Academic-Analyzer/models/local_baselines/graduate_dropout/department_03.joblib"
+    }
+]

@@ -1,0 +1,24 @@
+{
+    "method": "Centralized Logistic Regression",
+    "training_records": 2904,
+    "test_records": 726,
+    "accuracy": 0.8967,
+    "macro_precision": 0.9005,
+    "macro_recall": 0.8818,
+    "macro_f1": 0.8892,
+    "confusion_matrix": [
+        [
+            231,
+            53
+        ],
+        [
+            22,
+            420
+        ]
+    ],
+    "classes": [
+        "Dropout",
+        "Graduate"
+    ],
+    "model_path": "/run/media/mudassir_rehman/Data1/RIIO/Federated_Analyzer/Federated-Academic-Analyzer/models/centralized/graduate_dropout/centralized_model.joblib"
+}

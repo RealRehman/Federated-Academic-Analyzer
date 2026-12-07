@@ -14,8 +14,8 @@ dist/
 .env.*
 !.env.example
 
-# Generated model files
-models/
+# Generated model artifacts (root-level only)
+/models/
 *.joblib
 *.pkl
 
