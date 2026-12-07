@@ -1,0 +1,152 @@
+[
+    {
+        "round": 1,
+        "accuracy": 0.6709,
+        "macro_precision": 0.5877,
+        "macro_recall": 0.5098,
+        "macro_f1": 0.4357,
+        "communication": {
+            "downlink_bytes": 3065,
+            "uplink_bytes": 3065,
+            "total_bytes": 6130,
+            "downlink_kb": 2.9932,
+            "uplink_kb": 2.9932,
+            "total_kb": 5.9863
+        }
+    },
+    {
+        "round": 2,
+        "accuracy": 0.7342,
+        "macro_precision": 0.7532,
+        "macro_recall": 0.6157,
+        "macro_f1": 0.6146,
+        "communication": {
+            "downlink_bytes": 3065,
+            "uplink_bytes": 3065,
+            "total_bytes": 6130,
+            "downlink_kb": 2.9932,
+            "uplink_kb": 2.9932,
+            "total_kb": 5.9863
+        }
+    },
+    {
+        "round": 3,
+        "accuracy": 0.7468,
+        "macro_precision": 0.7481,
+        "macro_recall": 0.6448,
+        "macro_f1": 0.6535,
+        "communication": {
+            "downlink_bytes": 3065,
+            "uplink_bytes": 3065,
+            "total_bytes": 6130,
+            "downlink_kb": 2.9932,
+            "uplink_kb": 2.9932,
+            "total_kb": 5.9863
+        }
+    },
+    {
+        "round": 4,
+        "accuracy": 0.7722,
+        "macro_precision": 0.7775,
+        "macro_recall": 0.6832,
+        "macro_f1": 0.6987,
+        "communication": {
+            "downlink_bytes": 3065,
+            "uplink_bytes": 3065,
+            "total_bytes": 6130,
+            "downlink_kb": 2.9932,
+            "uplink_kb": 2.9932,
+            "total_kb": 5.9863
+        }
+    },
+    {
+        "round": 5,
+        "accuracy": 0.7722,
+        "macro_precision": 0.7775,
+        "macro_recall": 0.6832,
+        "macro_f1": 0.6987,
+        "communication": {
+            "downlink_bytes": 3065,
+            "uplink_bytes": 3065,
+            "total_bytes": 6130,
+            "downlink_kb": 2.9932,
+            "uplink_kb": 2.9932,
+            "total_kb": 5.9863
+        }
+    },
+    {
+        "round": 6,
+        "accuracy": 0.7722,
+        "macro_precision": 0.7775,
+        "macro_recall": 0.6832,
+        "macro_f1": 0.6987,
+        "communication": {
+            "downlink_bytes": 3065,
+            "uplink_bytes": 3065,
+            "total_bytes": 6130,
+            "downlink_kb": 2.9932,
+            "uplink_kb": 2.9932,
+            "total_kb": 5.9863
+        }
+    },
+    {
+        "round": 7,
+        "accuracy": 0.8101,
+        "macro_precision": 0.815,
+        "macro_recall": 0.7409,
+        "macro_f1": 0.7604,
+        "communication": {
+            "downlink_bytes": 3065,
+            "uplink_bytes": 3065,
+            "total_bytes": 6130,
+            "downlink_kb": 2.9932,
+            "uplink_kb": 2.9932,
+            "total_kb": 5.9863
+        }
+    },
+    {
+        "round": 8,
+        "accuracy": 0.7848,
+        "macro_precision": 0.7684,
+        "macro_recall": 0.7221,
+        "macro_f1": 0.7359,
+        "communication": {
+            "downlink_bytes": 3065,
+            "uplink_bytes": 3065,
+            "total_bytes": 6130,
+            "downlink_kb": 2.9932,
+            "uplink_kb": 2.9932,
+            "total_kb": 5.9863
+        }
+    },
+    {
+        "round": 9,
+        "accuracy": 0.7848,
+        "macro_precision": 0.7684,
+        "macro_recall": 0.7221,
+        "macro_f1": 0.7359,
+        "communication": {
+            "downlink_bytes": 3065,
+            "uplink_bytes": 3065,
+            "total_bytes": 6130,
+            "downlink_kb": 2.9932,
+            "uplink_kb": 2.9932,
+            "total_kb": 5.9863
+        }
+    },
+    {
+        "round": 10,
+        "accuracy": 0.7975,
+        "macro_precision": 0.7818,
+        "macro_recall": 0.7413,
+        "macro_f1": 0.7547,
+        "communication": {
+            "downlink_bytes": 3065,
+            "uplink_bytes": 3065,
+            "total_bytes": 6130,
+            "downlink_kb": 2.9932,
+            "uplink_kb": 2.9932,
+            "total_kb": 5.9863
+        }
+    }
+]

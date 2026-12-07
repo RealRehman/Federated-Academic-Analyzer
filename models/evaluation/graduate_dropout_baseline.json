@@ -1,0 +1,122 @@
+[
+    {
+        "department": "department_01",
+        "training_records": 1387,
+        "test_records": 726,
+        "accuracy": 0.8223,
+        "macro_precision": 0.8817,
+        "macro_recall": 0.7741,
+        "macro_f1": 0.7905,
+        "confusion_matrix": [
+            [
+                157,
+                127
+            ],
+            [
+                2,
+                440
+            ]
+        ],
+        "classes": [
+            "Dropout",
+            "Graduate"
+        ],
+        "model_path": "/run/media/mudassir_rehman/Data1/RIIO/Federated_Analyzer/Federated-Academic-Analyzer/models/local_baselines/graduate_dropout/department_01.joblib"
+    },
+    {
+        "department": "department_02",
+        "training_records": 54,
+        "test_records": 726,
+        "accuracy": 0.5,
+        "macro_precision": 0.7072,
+        "macro_recall": 0.5881,
+        "macro_f1": 0.4585,
+        "confusion_matrix": [
+            [
+                282,
+                2
+            ],
+            [
+                361,
+                81
+            ]
+        ],
+        "classes": [
+            "Dropout",
+            "Graduate"
+        ],
+        "model_path": "/run/media/mudassir_rehman/Data1/RIIO/Federated_Analyzer/Federated-Academic-Analyzer/models/local_baselines/graduate_dropout/department_02.joblib"
+    },
+    {
+        "department": "department_03",
+        "training_records": 941,
+        "test_records": 726,
+        "accuracy": 0.8361,
+        "macro_precision": 0.8344,
+        "macro_recall": 0.8509,
+        "macro_f1": 0.8338,
+        "confusion_matrix": [
+            [
+                261,
+                23
+            ],
+            [
+                96,
+                346
+            ]
+        ],
+        "classes": [
+            "Dropout",
+            "Graduate"
+        ],
+        "model_path": "/run/media/mudassir_rehman/Data1/RIIO/Federated_Analyzer/Federated-Academic-Analyzer/models/local_baselines/graduate_dropout/department_03.joblib"
+    },
+    {
+        "department": "department_04",
+        "training_records": 130,
+        "test_records": 726,
+        "accuracy": 0.4077,
+        "macro_precision": 0.6361,
+        "macro_recall": 0.5123,
+        "macro_f1": 0.3143,
+        "confusion_matrix": [
+            [
+                282,
+                2
+            ],
+            [
+                428,
+                14
+            ]
+        ],
+        "classes": [
+            "Dropout",
+            "Graduate"
+        ],
+        "model_path": "/run/media/mudassir_rehman/Data1/RIIO/Federated_Analyzer/Federated-Academic-Analyzer/models/local_baselines/graduate_dropout/department_04.joblib"
+    },
+    {
+        "department": "department_05",
+        "training_records": 392,
+        "test_records": 726,
+        "accuracy": 0.8733,
+        "macro_precision": 0.8673,
+        "macro_recall": 0.8663,
+        "macro_f1": 0.8668,
+        "confusion_matrix": [
+            [
+                237,
+                47
+            ],
+            [
+                45,
+                397
+            ]
+        ],
+        "classes": [
+            "Dropout",
+            "Graduate"
+        ],
+        "model_path": "/run/media/mudassir_rehman/Data1/RIIO/Federated_Analyzer/Federated-Academic-Analyzer/models/local_baselines/graduate_dropout/department_05.joblib"
+    }
+]

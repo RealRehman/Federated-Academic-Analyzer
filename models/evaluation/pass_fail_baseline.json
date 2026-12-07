@@ -1,0 +1,122 @@
+[
+    {
+        "department": "department_01",
+        "training_records": 57,
+        "test_records": 79,
+        "accuracy": 0.7595,
+        "macro_precision": 0.7495,
+        "macro_recall": 0.6738,
+        "macro_f1": 0.6871,
+        "confusion_matrix": [
+            [
+                11,
+                15
+            ],
+            [
+                4,
+                49
+            ]
+        ],
+        "classes": [
+            "0",
+            "1"
+        ],
+        "model_path": "/run/media/mudassir_rehman/Data1/RIIO/Federated_Analyzer/Federated-Academic-Analyzer/models/local_baselines/pass_fail/department_01.joblib"
+    },
+    {
+        "department": "department_02",
+        "training_records": 77,
+        "test_records": 79,
+        "accuracy": 0.7215,
+        "macro_precision": 0.7342,
+        "macro_recall": 0.5965,
+        "macro_f1": 0.5878,
+        "confusion_matrix": [
+            [
+                6,
+                20
+            ],
+            [
+                2,
+                51
+            ]
+        ],
+        "classes": [
+            "0",
+            "1"
+        ],
+        "model_path": "/run/media/mudassir_rehman/Data1/RIIO/Federated_Analyzer/Federated-Academic-Analyzer/models/local_baselines/pass_fail/department_02.joblib"
+    },
+    {
+        "department": "department_03",
+        "training_records": 23,
+        "test_records": 79,
+        "accuracy": 0.7215,
+        "macro_precision": 0.7237,
+        "macro_recall": 0.7533,
+        "macro_f1": 0.7138,
+        "confusion_matrix": [
+            [
+                22,
+                4
+            ],
+            [
+                18,
+                35
+            ]
+        ],
+        "classes": [
+            "0",
+            "1"
+        ],
+        "model_path": "/run/media/mudassir_rehman/Data1/RIIO/Federated_Analyzer/Federated-Academic-Analyzer/models/local_baselines/pass_fail/department_03.joblib"
+    },
+    {
+        "department": "department_04",
+        "training_records": 130,
+        "test_records": 79,
+        "accuracy": 0.7215,
+        "macro_precision": 0.7153,
+        "macro_recall": 0.7435,
+        "macro_f1": 0.7111,
+        "confusion_matrix": [
+            [
+                21,
+                5
+            ],
+            [
+                17,
+                36
+            ]
+        ],
+        "classes": [
+            "0",
+            "1"
+        ],
+        "model_path": "/run/media/mudassir_rehman/Data1/RIIO/Federated_Analyzer/Federated-Academic-Analyzer/models/local_baselines/pass_fail/department_04.joblib"
+    },
+    {
+        "department": "department_05",
+        "training_records": 29,
+        "test_records": 79,
+        "accuracy": 0.7089,
+        "macro_precision": 0.6804,
+        "macro_recall": 0.6948,
+        "macro_f1": 0.6844,
+        "confusion_matrix": [
+            [
+                17,
+                9
+            ],
+            [
+                14,
+                39
+            ]
+        ],
+        "classes": [
+            "0",
+            "1"
+        ],
+        "model_path": "/run/media/mudassir_rehman/Data1/RIIO/Federated_Analyzer/Federated-Academic-Analyzer/models/local_baselines/pass_fail/department_05.joblib"
+    }
+]

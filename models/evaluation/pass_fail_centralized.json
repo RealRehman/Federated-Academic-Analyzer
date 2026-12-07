@@ -1,0 +1,24 @@
+{
+    "method": "Centralized Logistic Regression",
+    "training_records": 316,
+    "test_records": 79,
+    "accuracy": 0.7468,
+    "macro_precision": 0.7153,
+    "macro_recall": 0.7231,
+    "macro_f1": 0.7187,
+    "confusion_matrix": [
+        [
+            17,
+            9
+        ],
+        [
+            11,
+            42
+        ]
+    ],
+    "classes": [
+        "0",
+        "1"
+    ],
+    "model_path": "/run/media/mudassir_rehman/Data1/RIIO/Federated_Analyzer/Federated-Academic-Analyzer/models/centralized/pass_fail/centralized_model.joblib"
+}

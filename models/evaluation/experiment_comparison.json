@@ -1,0 +1,164 @@
+[
+    {
+        "dataset": "graduate_dropout",
+        "method": "Local Baseline",
+        "department": "department_01",
+        "accuracy": 0.8223,
+        "macro_precision": 0.8817,
+        "macro_recall": 0.7741,
+        "macro_f1": 0.7905
+    },
+    {
+        "dataset": "graduate_dropout",
+        "method": "Local Baseline",
+        "department": "department_02",
+        "accuracy": 0.5,
+        "macro_precision": 0.7072,
+        "macro_recall": 0.5881,
+        "macro_f1": 0.4585
+    },
+    {
+        "dataset": "graduate_dropout",
+        "method": "Local Baseline",
+        "department": "department_03",
+        "accuracy": 0.8361,
+        "macro_precision": 0.8344,
+        "macro_recall": 0.8509,
+        "macro_f1": 0.8338
+    },
+    {
+        "dataset": "graduate_dropout",
+        "method": "Local Baseline",
+        "department": "department_04",
+        "accuracy": 0.4077,
+        "macro_precision": 0.6361,
+        "macro_recall": 0.5123,
+        "macro_f1": 0.3143
+    },
+    {
+        "dataset": "graduate_dropout",
+        "method": "Local Baseline",
+        "department": "department_05",
+        "accuracy": 0.8733,
+        "macro_precision": 0.8673,
+        "macro_recall": 0.8663,
+        "macro_f1": 0.8668
+    },
+    {
+        "dataset": "graduate_dropout",
+        "method": "Local Baseline Average",
+        "department": "All departments",
+        "accuracy": 0.6879,
+        "macro_precision": 0.7853,
+        "macro_recall": 0.7183,
+        "macro_f1": 0.6528
+    },
+    {
+        "dataset": "graduate_dropout",
+        "method": "Centralized",
+        "department": "Global Model",
+        "accuracy": 0.8967,
+        "macro_precision": 0.9005,
+        "macro_recall": 0.8818,
+        "macro_f1": 0.8892
+    },
+    {
+        "dataset": "graduate_dropout",
+        "method": "FEDAVG",
+        "department": "Global Model",
+        "accuracy": 0.8361,
+        "macro_precision": 0.8523,
+        "macro_recall": 0.805,
+        "macro_f1": 0.8176
+    },
+    {
+        "dataset": "graduate_dropout",
+        "method": "FEDPROX",
+        "department": "Global Model",
+        "accuracy": 0.8361,
+        "macro_precision": 0.8523,
+        "macro_recall": 0.805,
+        "macro_f1": 0.8176
+    },
+    {
+        "dataset": "pass_fail",
+        "method": "Local Baseline",
+        "department": "department_01",
+        "accuracy": 0.7595,
+        "macro_precision": 0.7495,
+        "macro_recall": 0.6738,
+        "macro_f1": 0.6871
+    },
+    {
+        "dataset": "pass_fail",
+        "method": "Local Baseline",
+        "department": "department_02",
+        "accuracy": 0.7215,
+        "macro_precision": 0.7342,
+        "macro_recall": 0.5965,
+        "macro_f1": 0.5878
+    },
+    {
+        "dataset": "pass_fail",
+        "method": "Local Baseline",
+        "department": "department_03",
+        "accuracy": 0.7215,
+        "macro_precision": 0.7237,
+        "macro_recall": 0.7533,
+        "macro_f1": 0.7138
+    },
+    {
+        "dataset": "pass_fail",
+        "method": "Local Baseline",
+        "department": "department_04",
+        "accuracy": 0.7215,
+        "macro_precision": 0.7153,
+        "macro_recall": 0.7435,
+        "macro_f1": 0.7111
+    },
+    {
+        "dataset": "pass_fail",
+        "method": "Local Baseline",
+        "department": "department_05",
+        "accuracy": 0.7089,
+        "macro_precision": 0.6804,
+        "macro_recall": 0.6948,
+        "macro_f1": 0.6844
+    },
+    {
+        "dataset": "pass_fail",
+        "method": "Local Baseline Average",
+        "department": "All departments",
+        "accuracy": 0.7266,
+        "macro_precision": 0.7206,
+        "macro_recall": 0.6924,
+        "macro_f1": 0.6768
+    },
+    {
+        "dataset": "pass_fail",
+        "method": "Centralized",
+        "department": "Global Model",
+        "accuracy": 0.7468,
+        "macro_precision": 0.7153,
+        "macro_recall": 0.7231,
+        "macro_f1": 0.7187
+    },
+    {
+        "dataset": "pass_fail",
+        "method": "FEDAVG",
+        "department": "Global Model",
+        "accuracy": 0.7975,
+        "macro_precision": 0.7818,
+        "macro_recall": 0.7413,
+        "macro_f1": 0.7547
+    },
+    {
+        "dataset": "pass_fail",
+        "method": "FEDPROX",
+        "department": "Global Model",
+        "accuracy": 0.7975,
+        "macro_precision": 0.7818,
+        "macro_recall": 0.7413,
+        "macro_f1": 0.7547
+    }
+]
