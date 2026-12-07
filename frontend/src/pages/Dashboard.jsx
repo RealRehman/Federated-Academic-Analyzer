@@ -59,7 +59,7 @@ export default function Dashboard() {
             <Badge tone="indigo">Dirichlet α = {FL_CONFIG.alpha}</Badge>
           </div>
           <h2 className="text-3xl font-extrabold leading-tight tracking-tight sm:text-4xl">
-            Three departments train together without sharing their student records.
+            Five departments train together without sharing their student records.
           </h2>
           <p className="text-sm leading-relaxed text-slate-300 sm:text-base">
             Compare local, centralized and federated logistic regression on two academic prediction tasks. All three departments run on one machine, so this demonstrates the method rather than a production deployment.
